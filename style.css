@@ -1,0 +1,136 @@
+
+:root {
+    color-scheme: light;
+    --navy: #173047;
+    --ink: #243341;
+    --muted: #647484;
+    --line: #dce3e9;
+    --bg: #f5f7fa;
+    --accent: #245b85;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont,
+        "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.85;
+}
+
+.container {
+    width: min(960px, 90%);
+    margin: 0 auto;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 28px 0;
+}
+
+header p {
+    margin: 4px 0 0;
+    color: #d1dce6;
+    font-size: 14px;
+}
+
+.brand {
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    background: white;
+    border-bottom: 1px solid var(--line);
+}
+
+nav .container {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 14px 0;
+}
+
+a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+main {
+    padding: 40px 0 60px;
+}
+
+h1 {
+    color: var(--navy);
+    font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.45;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+section {
+    margin: 28px 0;
+}
+
+.hero {
+    background: white;
+    padding: 34px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+article {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 22px;
+}
+
+article h2 { margin-top: 0; }
+
+footer {
+    background: var(--navy);
+    color: #d1dce6;
+    padding: 24px 0;
+    font-size: 13px;
+}
+
+footer a {
+    color: #fff;
+    margin-right: 18px;
+}
+
+@media (max-width: 600px) {
+    .cards { grid-template-columns: 1fr; }
+    .hero { padding: 22px; }
+    nav .container { gap: 14px; }
+}
